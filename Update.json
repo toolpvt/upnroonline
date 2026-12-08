@@ -6,21 +6,6 @@
       "Name": "TOOLPVT.exe",
       "Link": "https://raw.githubusercontent.com/toolpvt/upnroonline/main/TOOLPVT.exe",
       "Path": "\\"
-    },
-    {
-      "Name": "TOOL_UPSM.exe",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnroonline/main/TOOL_UPSM.exe",
-      "Path": "\\"
-    },
-    {
-      "Name": "iditem.txt",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnroonline/main/iditem.txt",
-      "Path": "\\"
-    },
-    {
-      "Name": "mapid.txt",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnroonline/main/mapid.txt",
-      "Path": "\\"
     }
   ]
 }
